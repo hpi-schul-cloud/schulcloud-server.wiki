@@ -15,8 +15,6 @@
 
 ## Schulen
 
-Schulen bieten...
-
 ### Einladung
 1. **Admin** erhält Einladungs-Link von **Team**
 
