@@ -18,20 +18,22 @@ Schulen bieten...
 <b>Team</b> bezeichnet die Nutzerbetreuung des Schul-Cloud Projekts.
 <b>Lehrer</b> bezeichnet sowohl Lehrkräfte als auch Betreuer, Kursleiter, Referenten... 
 </pre>
+
 ### Einladung
-1. **Admin** erhält Einladungslink von **Team**
+1. **Admin** erhält Einladungs-Link von **Team**
 
 ### Registrierung (Schule & Admin)
 1. **Admin** registriert sich (Name, Email, ...)
 1. **Admin** trägt Schul-Informationen ein
-1. **Admin** beantragt Freischaltung (= Formular absenden + Hinweis "Daten werden geprüft")
+1. **Admin** beantragt Freischaltung durch Absenden der eingegebenen Informationen
 
-### Datenprüfung
+### Validierung
 1. **Team** prüft Daten und schaltet Schule frei 
 1. **Admin** erhält E-Mail und Zugriff auf Administrationsseite
 
 ### Administration
-1. **Admin** legt Lehrer an → **Lehrer** erhält Email mit Registrierungslink
+1. **Admin** legt Lehrer an<br>
+  → **Lehrer** erhält Email mit Registrierungs-Link
 1. **Admin** legt Klassen an
 1. **Admin** legt Kurse an
 
