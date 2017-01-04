@@ -18,7 +18,7 @@
 ### Einladung
 1. **Admin** erhält Einladungs-Link von **Team**
 
-### Registrierung (Schule & Admin)
+### Registrierung
 1. **Admin** registriert sich (Name, Email, ...)
 1. **Admin** trägt Schul-Informationen ein
 1. **Admin** beantragt Freischaltung durch Absenden der eingegebenen Informationen
