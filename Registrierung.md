@@ -16,7 +16,7 @@ Schulen bieten...
 <pre>
 <b>Admin</b> bezeichnet im folgenden den Administratoren einer Schule.
 <b>Team</b> bezeichnet die Nutzerbetreuung des Schul-Cloud Projekts.
-<b>Lehrer</b> bezeichnet sowohl Lehrkräfte als auch Betreuer, Kursleiter, Referenten, etc. 
+<b>Lehrer</b> bezeichnet sowohl Lehrkräfte als auch Betreuer, Kursleiter, Referenten... 
 </pre>
 ### Einladung
 1. **Admin** erhält Einladungslink von **Team**
