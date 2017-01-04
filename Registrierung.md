@@ -41,8 +41,8 @@
 1. **Lehrkraft** aktualisiert ihre Daten (Name, Email, ...)
 
 ### Administration
-1. (optional) **Lehrkraft** legt eigene Klassen an
-1. (optional) **Lehrkraft** legt eigene Kurse an
+1. (optional) **Lehrkraft** legt *eigene* Klassen an
+1. (optional) **Lehrkraft** legt *eigene* Kurse an
 1. **Lehrkraft** übermittelt speziellen Einladungs-Link (schulspezifisch) an **Schüler**
 1. **Lehrkraft** fügt registrierte Schüler (bzw. Schüleranfragen (s.u.)) zu Kurs/Klasse hinzu
 
