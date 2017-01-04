@@ -1,16 +1,17 @@
 ## Inhalte
 
 1. [Schulen](#Schulen)
-1. [Lehrer / Schulpersonal](#)
+1. [Lehrkräfte](#)
 1. [Schüler](#)
 
 ## Schulen
 
 Schulen bieten...
+
 <pre>
 <b>Admin</b> bezeichnet im folgenden den Administratoren einer Schule.
 <b>Team</b> bezeichnet die Nutzerbetreuung des Schul-Cloud Projekts.
-<b>Lehrer</b> bezeichnet sowohl Lehrkräfte als auch Betreuer, Kursleiter, Referenten... 
+<b>Lehrkraft</b> bezeichnet sowohl Lehrer als auch Betreuer, Kursleiter, Referenten... 
 </pre>
 
 ### Einladung
@@ -28,11 +29,18 @@ Schulen bieten...
 ### Administration
 1. **Admin** legt Lehrer an<br>
   → **Lehrer** erhält Email mit Registrierungs-Link
-1. **Admin** legt Klassen an
-1. **Admin** legt Kurse an
+1. **Admin** legt Klassen an und fügt **Lehrkraft** hinzu
+1. **Admin** legt Kurse an und fügt **Lehrkraft** hinzu
 
 
-## Lehrer / Schulpersonal
+## Lehrkräfte
+
+### Registrierung
+1. **Lehrkraft** erhält Registrierungs-Link von **Admin** (automatisch)
+1. **Lehrkraft** aktualisiert seine Daten (Name, Email, ...)
+
+### Administration
+1. **Lehrkraft** trägt Schul-Informationen ein
 
 
 ## Schüler
