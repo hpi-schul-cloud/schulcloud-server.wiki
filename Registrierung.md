@@ -1,9 +1,3 @@
-<style>
-#nico {
-background:#000;
-}
-</style>
-
 ## Inhalte
 
 1. [Schulen](#Schulen)
