@@ -12,6 +12,7 @@
 <b>Schüler</b> ...
 </pre>
 
+&nbsp;
 
 ## Schulen
 
