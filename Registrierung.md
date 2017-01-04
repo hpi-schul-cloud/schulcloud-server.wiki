@@ -32,6 +32,7 @@
   → **Lehrer** erhält Email mit Registrierungs-Link
 1. (optional) **Admin** legt Klassen/Kurse an und fügt **Lehrkraft** hinzu
 
+&nbsp;
 
 ## Lehrkräfte
 
@@ -44,7 +45,7 @@
 1. **Lehrkraft** übermittelt speziellen Einladungs-Link (schulspezifisch) an **Schüler**
 1. **Lehrkraft** fügt registrierte Schüler (bzw. Schüleranfragen (s.u.)) zu Kurs/Klasse hinzu
 
-
+&nbsp;
 
 ## Schüler
 
