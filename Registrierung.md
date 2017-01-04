@@ -12,6 +12,7 @@ Schulen bieten...
 <b>Admin</b> bezeichnet im folgenden den Administratoren einer Schule.
 <b>Team</b> bezeichnet die Nutzerbetreuung des Schul-Cloud Projekts.
 <b>Lehrkraft</b> bezeichnet sowohl Lehrer als auch Betreuer, Kursleiter, Referenten... 
+<b>Schüler</b> ...
 </pre>
 
 ### Einladung
@@ -37,10 +38,12 @@ Schulen bieten...
 
 ### Registrierung
 1. **Lehrkraft** erhält Registrierungs-Link von **Admin** (automatisch)
-1. **Lehrkraft** aktualisiert seine Daten (Name, Email, ...)
+1. **Lehrkraft** aktualisiert ihre Daten (Name, Email, ...)
 
 ### Administration
-1. **Lehrkraft** trägt Schul-Informationen ein
+1. **Lehrkraft** übermittelt speziellen Registrierungs-Link (schulspezifisch) an **Schüler**
+1. **Lehrkraft** fügt registrierte Schüler (bzw. Schüleranfragen (s.u.)) zu Kurs/Klasse hinzu
+
 
 
 ## Schüler
