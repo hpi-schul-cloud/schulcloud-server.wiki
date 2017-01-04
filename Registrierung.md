@@ -4,9 +4,6 @@
 1. [Lehrkräfte](#)
 1. [Schüler](#)
 
-## Schulen
-
-Schulen bieten...
 
 <pre>
 <b>Admin</b> bezeichnet im folgenden den Administratoren einer Schule.
@@ -14,6 +11,11 @@ Schulen bieten...
 <b>Lehrkraft</b> bezeichnet sowohl Lehrer als auch Betreuer, Kursleiter, Referenten... 
 <b>Schüler</b> ...
 </pre>
+
+
+## Schulen
+
+Schulen bieten...
 
 ### Einladung
 1. **Admin** erhält Einladungs-Link von **Team**
