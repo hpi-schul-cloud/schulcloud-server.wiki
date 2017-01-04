@@ -1,3 +1,3 @@
-1. [Einführung]()
-1. [Architektur]()
-1. [Registrierung]()
+1. [Einführung](https://github.com/schulcloud/schulcloud-server/wiki/Einf%C3%BChrung)
+1. [Architektur](https://github.com/schulcloud/schulcloud-server/wiki/Architektur)
+1. [Registrierung](https://github.com/schulcloud/schulcloud-server/wiki/Registrierung)
