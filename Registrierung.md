@@ -1,3 +1,9 @@
+<style>
+#nico {
+background:#000;
+}
+</style>
+
 ## Inhalte
 
 1. [Schulen](#Schulen)
@@ -7,13 +13,11 @@
 ## Schulen
 
 Schulen bieten...
-
-> **Admin** bezeichnet im folgenden den Administratoren einer Schule.
-> 
-> **Team** bezeichnet die Nutzerbetreuung des Schul-Cloud Projekts.
->
-> **Lehrer** bezeichnet sowohl Lehrkräfte als auch Betreuer, Kursleiter, Referenten, etc. 
-
+<pre>
+<b>Admin</b> bezeichnet im folgenden den Administratoren einer Schule.
+<b>Team</b> bezeichnet die Nutzerbetreuung des Schul-Cloud Projekts.
+<b>Lehrer</b> bezeichnet sowohl Lehrkräfte als auch Betreuer, Kursleiter, Referenten, etc. 
+</pre>
 ### Einladung
 1. **Admin** erhält Einladungslink von **Team**
 
