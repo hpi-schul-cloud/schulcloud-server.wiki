@@ -9,7 +9,8 @@
 <b>Admin</b> bezeichnet im folgenden den Administratoren einer Schule.
 <b>Team</b> bezeichnet die Nutzerbetreuung des Schul-Cloud Projekts.
 <b>Lehrkraft</b> bezeichnet sowohl Lehrer als auch Betreuer, Kursleiter, Referenten... 
-<b>Schüler</b> ...
+<b>Schüler</b> selbsterklärend.
+<b>System</b> bezeichnet die Schul-Cloud.
 </pre>
 
 &nbsp;
@@ -50,4 +51,14 @@
 
 ## Schüler
 
-(Schreibt @Langleu)
+### Registrierung
+
+#### Schule ohne Moodle etc.
+1. **Admin**/**Lehrkraft** erstellt Einladungs-Link
+1. **Lehrkraft** verteilt diesen via E-Mail oder an der Tafel
+1. **Schüler** registriert sich mit seinen Daten
+
+#### Schule mit Moodle etc.
+1. **Schüler** wählt seine Schule beim Login aus und meldet sich mit seinen Moodle-Daten an
+1. **System** registriert neuen Nutzer und leitet auf Registrierungsseite weiter
+1. **Schüler** registriert sich mit seinen Daten
