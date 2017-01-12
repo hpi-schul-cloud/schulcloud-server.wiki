@@ -21,4 +21,5 @@ Die Schul-Cloud fungiert hier als Tool Consumer. Die Plattform stellt eine Auswa
 
 ## Technischer Ablauf
 
+![lti tool process - page 1](https://cloud.githubusercontent.com/assets/9433996/21891669/1c2263aa-d8d4-11e6-974f-1ef545e7eb53.png)
 
