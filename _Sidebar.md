@@ -2,3 +2,4 @@
 1. [Architektur](https://github.com/schulcloud/schulcloud-server/wiki/Architektur)
 1. [Registrierung](https://github.com/schulcloud/schulcloud-server/wiki/Registrierung)
 1. [LTI Tools](https://github.com/schulcloud/schulcloud-server/wiki/LTI Tools)
+1. [Dateiverwaltung](https://github.com/schulcloud/schulcloud-server/wiki/Dateiverwaltung)
