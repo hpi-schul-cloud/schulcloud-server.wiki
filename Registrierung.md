@@ -21,15 +21,10 @@
 1. **Admin** erhält Einladungs-Link von **Team**
 
 ### Registrierung
-1. **Admin** registriert sich (Name, Email, ...)
-1. **Admin** trägt Schul-Informationen ein
-1. **Admin** beantragt Freischaltung durch Absenden der eingegebenen Informationen
-
-### Validierung
-1. **Team** prüft Daten und schaltet Schule frei 
-1. **Admin** erhält E-Mail und Zugriff auf Administrationsseite
+1. **Admin** registriert sich (Name, Email, Telefon, Passwort)
 
 ### Administration
+1. **Admin** trägt Schul-Informationen ein
 1. **Admin** legt Lehrer an<br>
   → **Lehrer** erhält Email mit Registrierungs-Link
 1. (optional) **Admin** legt Klassen/Kurse an und fügt **Lehrkraft** hinzu
@@ -53,12 +48,19 @@
 
 ### Registrierung
 
-#### Schule ohne Moodle etc.
+#### Schule ohne SSO (Moodle, ITSlearning, LernSax)
+
+![](https://github.com/schulcloud/schulcloud-server/wiki/images/login-regular.png)
+
 1. **Admin**/**Lehrkraft** erstellt Einladungs-Link
 1. **Lehrkraft** verteilt diesen via E-Mail oder an der Tafel
 1. **Schüler** registriert sich mit seinen Daten
 
-#### Schule mit Moodle etc.
+#### Schule mit SSO (Moodle, ITSlearning, LernSax)
+
+![](https://github.com/schulcloud/schulcloud-server/wiki/images/login-sso.png)
+
 1. **Schüler** wählt seine Schule beim Login aus und meldet sich mit seinen Moodle-Daten an
 1. **System** registriert neuen Nutzer und leitet auf Registrierungsseite weiter
-1. **Schüler** registriert sich mit seinen Daten
+1. **Schüler** registriert sich mit seinen Daten (Vorname, Nachname, E-Mail-Adresse)
+
