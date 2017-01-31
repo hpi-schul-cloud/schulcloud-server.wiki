@@ -9,7 +9,27 @@ Die Struktur der Schul-Cloud Dateiverwaltung sieht vor, dass jede Schule eine ei
 * users, welche die Dateiverwaltung für jeden Schüler/ Lehrer der Schule besitzt
 ![dateiverwaltung - ordnerstruktur - page 1](https://cloud.githubusercontent.com/assets/9433996/22286151/7c79f2a8-e2ee-11e6-9b96-46de0baadf0b.png)
 
-Diese Struktur kann beliebig ausgebaut werden auf Landesebene, Bundesebene etc.
+Diese Struktur kann beliebig ausgebaut werden auf Landesebene, Bundesebene etc. 
 
-# Kommunikation Frontend - Backend - AWS
+# Kommunikationsablauf
+
+<pre>
+<b>Client</b> bezeichnet im folgenden das Schul-Cloud Frontend.
+<b>Server</b> bezeichnet im folgenden das Schul-Cloud Backend.
+<b>Storage-Provider</b> bezeichnet im folgenden einen File-Storage Provider, z.B. einen S3 Server
+</pre>
+
+Im Grunde wird die gesamte Verwaltung der Dateistruktur über den Server vorgenommen. Dieser stellt Schnittstellen bereit, damit der Server Aktionen über bestimmte Dateien vornehmen kann. Der Server wählt zudem für jede Schule den richtigen Storage-Provider über ein [Strategy Pattern](https://de.wikipedia.org/wiki/Strategie_(Entwurfsmuster)) aus. Das Permission-Management wird vom Schul-Cloud-Server betrieben, indem für jeden Request ein storageContext mitgesendet werden muss. Über den im Client authentifizierten User wird dann geprüft, ob er entsprechende Berechtigungen im vorhandenen Kontext hat (z.B. ist er Lehrer des Kurses, ist er Mitglied des Kurses, handelt es sich tatsächlich um seinen Ordner usw.). Momentan verfügt der Server über folgende Funktionen:
+* create, erstellt für eine Schule eine logische File Einheit auf dem Schul-Storage
+* getFiles, erstellt eine Liste der aktuell auf dem Storage befindlichen Dateien für einen bestimmten Kontext (z.B. Kurs, Schüler usw.).
+* deleteFile, löscht eine Datei aus einem gegebenen Kontext
+
+Im Folgenden wird diese Art der Kommunikation am Beispiel von getFiles beschrieben:
+
+
+
+Bei bestimmten Funktionen, wie zum Beispiel dem Uploaden einer Datei, d.h. wo tatsächliche File-Stream vom Client gesendet werden müssen, generiert der Server nur eine Berechtigungs-Url, auf die der Client dann zum Uploaden oder Downloaden zugreifen kann. 
+
+Im Folgenden wird diese Art der Kommunikation am Beispiel von downloadFile beschrieben:
+
 
