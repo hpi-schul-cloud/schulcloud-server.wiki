@@ -26,10 +26,13 @@ Im Grunde wird die gesamte Verwaltung der Dateistruktur über den Server vorgeno
 
 Im Folgenden wird diese Art der Kommunikation am Beispiel von getFiles beschrieben:
 
-
+![kommunikation backend - frontend - filestorage provider - client-backend-storage](https://cloud.githubusercontent.com/assets/9433996/22461863/4e2dbd28-e7ab-11e6-97e6-48782d9f6ed7.png)
 
 Bei bestimmten Funktionen, wie zum Beispiel dem Uploaden einer Datei, d.h. wo tatsächliche File-Stream vom Client gesendet werden müssen, generiert der Server nur eine Berechtigungs-Url, auf die der Client dann zum Uploaden oder Downloaden zugreifen kann. 
 
 Im Folgenden wird diese Art der Kommunikation am Beispiel von downloadFile beschrieben:
+
+
+![kommunikation backend - frontend - filestorage provider - uploadfile](https://cloud.githubusercontent.com/assets/9433996/22462017/eb2191b8-e7ab-11e6-9af1-b4690b2d3bb4.png)
 
 
