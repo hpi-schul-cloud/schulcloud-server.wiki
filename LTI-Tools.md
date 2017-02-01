@@ -1,7 +1,7 @@
 ## LTI - Definition
 
-LTI steht für Learning Tools Interoperability und ist eine standard Spezifikation die es erlaubt Drittanbietern ihre Lernsoftware einfach zu verbreiten.
-Dabei gibt es den Tool Provider, welcher der Anbieter einer Lernsoftware ist, und den Tool Consumer, welcher in den meisten Fällen ein LMS (Learn Management System) oder anderes System ist.
+LTI steht für Learning Tools Interoperability und ist eine Standardspezifikation, die es Drittanbietern erlaubt, ihre Lernsoftware einfach zu verbreiten.
+Dabei gibt es den _Tool Provider_, welcher der Anbieter einer Lernsoftware ist, und den _Tool Consumer_, welcher in den meisten Fällen ein LMS (Learn Management System) oder anderes System ist.
 
 ## Nutzung in der Schul-Cloud
 Die Schul-Cloud fungiert hier als Tool Consumer. Die Plattform stellt eine Auswahl von Tool Providern bereit, welche vorher auf datenschutzrechtliche Standards geprüft wurden. Diese Tools können durch eine Lehrkraft zu einem Kurs hinzugefügt werden und im Kurskontext genutzt werden.
