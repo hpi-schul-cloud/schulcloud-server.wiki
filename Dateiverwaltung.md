@@ -24,6 +24,8 @@ Im Grunde wird die gesamte Verwaltung der Dateistruktur über den Server vorgeno
 * `getFiles`, erstellt eine Liste der aktuell auf dem Storage befindlichen Dateien für einen bestimmten Kontext (z.B. Kurs, Schüler usw.).
 * `deleteFile`, löscht eine Datei aus einem gegebenen Kontext
 
+Die API-Funktionalität ist [über Swagger dokumentiert](https://schul.tech:3030/docs/#!/fileStorage)
+
 Im Folgenden wird diese Art der Kommunikation am Beispiel von getFiles beschrieben:
 
 ![kommunikation backend - frontend - filestorage provider - client-backend-storage](https://cloud.githubusercontent.com/assets/9433996/22461863/4e2dbd28-e7ab-11e6-97e6-48782d9f6ed7.png)
