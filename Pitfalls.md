@@ -1,0 +1,2 @@
+## Mongoose queries not executing
+This happens if there's no connection to the database (see <http://stackoverflow.com/questions/12240410/mongoose-findone-function-not-being-executed>). To ensure that it works in tests, `require` `app.js`
