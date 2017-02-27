@@ -21,8 +21,10 @@ Diese Struktur kann beliebig ausgebaut werden auf Landesebene, Bundesebene etc.
 
 Im Grunde wird die gesamte Verwaltung der Dateistruktur über den Server vorgenommen. Dieser stellt Schnittstellen bereit, damit der Server Aktionen über bestimmte Dateien vornehmen kann. Der Server wählt zudem für jede Schule den richtigen Storage-Provider über ein [Strategy Pattern](https://de.wikipedia.org/wiki/Strategie_(Entwurfsmuster)) aus. Das Permission-Management wird vom Schul-Cloud-Server betrieben, wobei für jeden Request ein storageContext mitgesendet werden muss. Über den im Client authentifizierten User wird dann geprüft, ob er entsprechende Berechtigungen im vorhandenen Kontext hat (z.B. ist er Lehrer des Kurses, ist er Mitglied des Kurses, handelt es sich tatsächlich um seinen Ordner usw.). Momentan verfügt der Server über folgende Funktionen:
 * `create`, erstellt für eine Schule eine logische Dateieinheit auf dem Storage-Provider der Schule
-* `getFiles`, erstellt eine Liste der aktuell auf dem Storage befindlichen Dateien für einen bestimmten Kontext (z.B. Kurs, Schüler usw.).
-* `deleteFile`, löscht eine Datei aus einem gegebenen Kontext
+* `getFiles`, erstellt eine Liste der aktuell auf dem Storage befindlichen Dateien und Ordner für einen bestimmten Kontext (z.B. Kurs, Schüler usw.).
+* `deleteFile`, löscht eine Datei aus einem gegebenen Kontext.
+* `generateSignedUrl`, erstellt eine signierten Zugriffslink, um extern Operationen auszuführen (z.B. Uploaden oder Downloaden von Dateien).
+* `createDirectory`, erstellt einen neuen Ordner.
 
 Die API-Funktionalität ist [über Swagger dokumentiert](https://schul.tech:3030/docs/#!/fileStorage)
 
