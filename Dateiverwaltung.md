@@ -1,6 +1,8 @@
 # Einführung
 Über die Schul-Cloud ist es möglich, in mehreren Kontexten eine eigene Dateiverwaltung einzurichten. So können beispielsweise Lehrer Dateien für ihre Kurse verwalten, Schulleiter schulweite Dateien verbreiten und jeder Schüler seine eigenen Ordner verwalten. Die Schul-Cloud bietet hier Verknüpfungen mit mehreren Diensten, wie zum Beispiel [Amazon S3](https://en.wikipedia.org/wiki/Amazon_S3).
 
+![strategy pattern files](https://cloud.githubusercontent.com/assets/9433996/24956834/cc582b8c-1f89-11e7-9307-f57d462c503b.png)
+
 # Ordnerstruktur
 Die Struktur der Schul-Cloud Dateiverwaltung sieht vor, dass jede Schule eine eigene logische Einheit besitzt. Im AWS-S3-Standard wäre dies ein Bucket. Diese Einheit enthält wiederum vier große Subkomponenten als Unterordner:
 * `school`, welche Dateien auf Schulebene besitzt und vom Schuladmin verwaltet werden und mit allen Angehörigen einer Schule, d.h. Schüler, Lehrer, AG-Leiter usw. geteilt werden können
@@ -39,3 +41,4 @@ Im Folgenden wird diese Art der Kommunikation am Beispiel von downloadFile besch
 
 ![kommunikation backend - frontend - filestorage provider - uploadfile](https://cloud.githubusercontent.com/assets/9433996/22462017/eb2191b8-e7ab-11e6-9af1-b4690b2d3bb4.png)
 
+Bilder Copyright by Amazon, Microsoft
