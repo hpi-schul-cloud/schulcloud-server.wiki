@@ -3,3 +3,4 @@
 1. [Registrierung](https://github.com/schulcloud/schulcloud-server/wiki/Registrierung)
 1. [LTI Tools](https://github.com/schulcloud/schulcloud-server/wiki/LTI-Tools)
 1. [Dateiverwaltung](https://github.com/schulcloud/schulcloud-server/wiki/Dateiverwaltung)
+1. [Empfohlene Development Libraries](https://github.com/schulcloud/schulcloud-server/wiki/Empfohlende-Development-Libraries)
