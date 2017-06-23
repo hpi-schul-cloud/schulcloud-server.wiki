@@ -1,6 +1,7 @@
 1. [Einführung](https://github.com/schulcloud/schulcloud-server/wiki/Einf%C3%BChrung)
 1. [Architektur](https://github.com/schulcloud/schulcloud-server/wiki/Architektur)
 1. [Registrierung](https://github.com/schulcloud/schulcloud-server/wiki/Registrierung)
+    1. [Moodle-SSO](https://github.com/schul-cloud/schulcloud-server/wiki/Einrichtung-einer-Moodle-Installation-für-Single-sign-on-bei-Schul-Cloud)
 1. [LTI Tools](https://github.com/schulcloud/schulcloud-server/wiki/LTI-Tools)
 1. [Dateiverwaltung](https://github.com/schulcloud/schulcloud-server/wiki/Dateiverwaltung)
 1. [Empfohlene Development Libraries](https://github.com/schulcloud/schulcloud-server/wiki/Empfohlene-Development-Libraries)
