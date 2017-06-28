@@ -14,7 +14,7 @@ Melden Sie sich als Administrator beim Moodle Ihrer Schule an. Öffnen Sie die E
 Öffnen Sie den Einstellungspunkt "Mobile App", in der Regel ganz am Ende der Liste.
 Setzen Sie ein Häkchen bei "Webservice für mobile Endgeräte aktivieren" und bestätigen Sie durch Klicken auf "Änderungen sichern".
 
-_Bei älteren Moodle-Versionen befindet sich dieser Menüpunkt unter Umständen unter Website-Administration - Plugins - Webservices_
+_Bei älteren Moodle-Versionen befindet sich dieser Menüpunkt unter Umständen unter Website-Administration - Plugins - Webservices - Mobile_
 [[images/mobile_app.png]]
 
 # Einrichten der Schul-Cloud
