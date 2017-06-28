@@ -3,6 +3,7 @@ Benötigt werden
 * Ein Administrator-Account bei der Schul-Cloud
 
 # Einrichten der Moodle-Instanz
+_Diese Anleitung wurde mit Moodle-Version 3.3 erstellt. Einzelne Schritte können bei älteren Versionen abweichen._
 Melden Sie sich als Administrator beim Moodle Ihrer Schule an. Öffnen Sie die Einstellungen.
 [[images/settings.png]]
 
@@ -11,6 +12,7 @@ Melden Sie sich als Administrator beim Moodle Ihrer Schule an. Öffnen Sie die E
 
 Öffnen Sie den Einstellungspunkt "Mobile App", in der Regel ganz am Ende der Liste.
 Setzen Sie ein Häkchen bei "Webservice für mobile Endgeräte aktivieren" und bestätigen Sie durch Klicken auf "Änderungen sichern".
+_Bei älteren Moodle-Versionen befindet sich dieser Menüpunkt unter Umständen unter Website-Administration - Plugins - Webservices_
 [[images/mobile_app.png]]
 
 # Einrichten der Schul-Cloud
