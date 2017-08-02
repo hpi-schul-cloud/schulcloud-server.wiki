@@ -14,7 +14,7 @@
 </pre>
 
 ## Rollen
-In der Schul-Cloud werden Berechtigungen nehmen der eigentlichen Rolle (`teacher`, `student`, `administrator`, `superhero`) über weitere Zugriffsrechte geregelt. Das Datenmodell sieht vor, dass jede `role` über verschiedene `permissions` verfügt. Diese sind momentan:
+In der Schul-Cloud werden Berechtigungen neben der eigentlichen Rolle (`teacher`, `student`, `administrator`, `superhero`) über weitere Zugriffsrechte geregelt. Das Datenmodell sieht vor, dass jede `role` über verschiedene `permissions` verfügt. Diese sind momentan:
 
 <pre>
 <b>user</b>
