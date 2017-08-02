@@ -13,6 +13,32 @@
 <b>System</b> bezeichnet die Schul-Cloud.
 </pre>
 
+## Rollen
+In der Schul-Cloud werden Berechtigungen nehmen der eigentlichen Rolle (Lehrer, Schüler, Administrator, SuperHero) über weitere Zugriffsrechte geregelt. Das Datenmodell sieht vor, dass jede `role` über verschiedene `permissions` verfügt. Diese sind momentan:
+
+<pre>
+<b>user</b>
+* "BASE_VIEW", der Nutzer darf die generelle Anwendung sehen.
+* "DASHBOARD_VIEW", der Nutzer darf das Dashboard sehen.
+* "TOOL_VIEW", der Nutzer darf Tools sehen.
+</pre>
+
+Die Rolle `user` ist eine Oberrolle aller anderen Rollen. Somit hat jeder Schul-Cloud Nutzer diese Basisberechtigungen.
+
+<pre>
+<b>teacher</b>
+* "LESSONS_VIEW", der Lehrer darf neue Themen erstellen.
+* "TOOL_NEW_VIEW", der Lehrer darf neue Tools erstellen.
+* "COURSE_EDIT", der Lehrer darf Kurse/Klassen bearbeiten.
+* "STUDENT_CREATE", der Lehrer darf Schüler zur Schule hinzufügen.
+* "TEACHER_CREATE", der Lehrer darf Lehrer zur Schule hinzufügen.
+</pre>
+
+<pre>
+<b>administrator</b>
+* "ADMIN_VIEW", der Schul-Admin darf den Administrationsbereich der Schule sehen.
+</pre>
+
 &nbsp;
 
 ## Schulen
