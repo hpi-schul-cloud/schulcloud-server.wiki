@@ -21,6 +21,13 @@ In der Schul-Cloud werden Berechtigungen neben der eigentlichen Rolle (`teacher`
 * "BASE_VIEW", der Nutzer darf die generelle Anwendung sehen.
 * "DASHBOARD_VIEW", der Nutzer darf das Dashboard sehen.
 * "TOOL_VIEW", der Nutzer darf Tools sehen.
+* "HOMEWORK_CREATE", der Nutzer darf Hausaufgabe erstellen.
+* "PASSWORD_EDIT", der Nutzer darf sein Password ändern.
+* "FOLDER_DELETE", der Nutzer darf Ordner löschen.
+* "FOLDER_CREATE", der Nutzer darf Ordner erstellen.
+* "FILE_DELETE", der Nutzer darf Dateien löschen.
+* "FILE_CREATE", der Nutzer darf Dateien erstellen.
+* "CALENDAR_EVENT_CREATE", der Nutzer darf Kalendar Events erstellen.
 </pre>
 
 Die Rolle `user` ist eine Oberrolle aller anderen Rollen. Somit hat jeder Schul-Cloud Nutzer diese Basisberechtigungen.
@@ -37,6 +44,20 @@ Die Rolle `user` ist eine Oberrolle aller anderen Rollen. Somit hat jeder Schul-
 <pre>
 <b>administrator</b>
 * "ADMIN_VIEW", der Schul-Admin darf den Administrationsbereich der Schule sehen.
+</pre>
+
+<pre>
+<b>demo</b>
+* "BASE_VIEW", der Nutzer darf die generelle Anwendung sehen.
+* "DASHBOARD_VIEW", der Nutzer darf das Dashboard sehen.
+* "LESSONS_VIEW", der Nutzer darf neue Themen erstellen.
+* "TOOL_NEW_VIEW", der Nutzer darf neue Tools erstellen.
+* "TOOL_VIEW", der Nutzer darf Tools sehen.
+</pre>
+
+<pre>
+<b>helpdesk</b>
+* "HELPDESK_VIEW", der Nutzer darf den Helpdesk sehen und bearbeiten.
 </pre>
 
 &nbsp;
