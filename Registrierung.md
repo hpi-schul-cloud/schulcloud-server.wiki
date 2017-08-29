@@ -27,6 +27,7 @@ In der Schul-Cloud werden Berechtigungen neben der eigentlichen Rolle (`teacher`
 * "FOLDER_CREATE", der Nutzer darf Ordner erstellen.
 * "FILE_DELETE", der Nutzer darf Dateien löschen.
 * "FILE_CREATE", der Nutzer darf Dateien erstellen.
+* "FILE_MOVE", der Nutzer darf Dateien verschieben.
 * "CALENDAR_EVENT_CREATE", der Nutzer darf Kalendar Events erstellen.
 </pre>
 
