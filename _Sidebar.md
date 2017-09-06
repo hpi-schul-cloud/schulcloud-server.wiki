@@ -5,6 +5,7 @@
     1. [IServ-SSO](https://github.com/schul-cloud/schulcloud-server/wiki/Einrichtung-einer-IServ-Installation-für-Single-sign-on-bei-Schul-Cloud)
     1. [LernSax-SSO](https://github.com/schul-cloud/schulcloud-server/wiki/Einrichtung-einer-LernSax-Installation-f%C3%BCr-Single-sign-on-bei-Schul-Cloud)
     1. [itslearning-SSO](https://github.com/schul-cloud/schulcloud-server/wiki/Einrichtung-einer-itslearning-Installation-f%C3%BCr-Single-sign-on-bei-Schul-Cloud)
+1. [Permissions](https://github.com/schul-cloud/schulcloud-server/wiki/Permissions)
 1. [LTI Tools](https://github.com/schulcloud/schulcloud-server/wiki/LTI-Tools)
     1. [LTI implementieren](https://github.com/schul-cloud/schulcloud-server/wiki/LTI-implementieren)
 1. [Dateiverwaltung](https://github.com/schulcloud/schulcloud-server/wiki/Dateiverwaltung)
