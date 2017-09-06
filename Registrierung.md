@@ -14,52 +14,26 @@
 </pre>
 
 ## Rollen
-In der Schul-Cloud werden Berechtigungen neben der eigentlichen Rolle (`teacher`, `student`, `administrator`, `superhero`) über weitere Zugriffsrechte geregelt. Das Datenmodell sieht vor, dass jede `role` über verschiedene `permissions` verfügt. Diese sind momentan:
+In der Schul-Cloud werden Berechtigungen neben der eigentlichen Rolle (`teacher`, `student`, `administrator`, `superhero`) über weitere Zugriffsrechte geregelt. Das Datenmodell sieht vor, dass jede `role` über verschiedene `permissions` verfügt.
+Permissions werden in einem weiteren Eintrag behandelt, diesen finden Sie [hier](https://github.com/schul-cloud/schulcloud-server/wiki/Permissions).
 
+Folgende Rollen gibt es zurzeit:
 <pre>
 <b>user</b>
-* "BASE_VIEW", der Nutzer darf die generelle Anwendung sehen.
-* "DASHBOARD_VIEW", der Nutzer darf das Dashboard sehen.
-* "TOOL_VIEW", der Nutzer darf Tools sehen.
-* "HOMEWORK_CREATE", der Nutzer darf Hausaufgabe erstellen.
-* "PASSWORD_EDIT", der Nutzer darf sein Password ändern.
-* "FOLDER_DELETE", der Nutzer darf Ordner löschen.
-* "FOLDER_CREATE", der Nutzer darf Ordner erstellen.
-* "FILE_DELETE", der Nutzer darf Dateien löschen.
-* "FILE_CREATE", der Nutzer darf Dateien erstellen.
-* "FILE_MOVE", der Nutzer darf Dateien verschieben.
-* "CALENDAR_EVENT_CREATE", der Nutzer darf Kalendar Events erstellen.
-</pre>
-
-Die Rolle `user` ist eine Oberrolle aller anderen Rollen. Somit hat jeder Schul-Cloud Nutzer diese Basisberechtigungen.
-
-<pre>
 <b>teacher</b>
-* "LESSONS_VIEW", der Lehrer darf neue Themen erstellen.
-* "TOOL_NEW_VIEW", der Lehrer darf neue Tools erstellen.
-* "COURSE_EDIT", der Lehrer darf Kurse/Klassen bearbeiten.
-* "STUDENT_CREATE", der Lehrer darf Schüler zur Schule hinzufügen.
-* "TEACHER_CREATE", der Lehrer darf Lehrer zur Schule hinzufügen.
-</pre>
-
-<pre>
+<b>student</b>
 <b>administrator</b>
-* "ADMIN_VIEW", der Schul-Admin darf den Administrationsbereich der Schule sehen.
-</pre>
-
-<pre>
-<b>demo</b>
-* "BASE_VIEW", der Nutzer darf die generelle Anwendung sehen.
-* "DASHBOARD_VIEW", der Nutzer darf das Dashboard sehen.
-* "LESSONS_VIEW", der Nutzer darf neue Themen erstellen.
-* "TOOL_NEW_VIEW", der Nutzer darf neue Tools erstellen.
-* "TOOL_VIEW", der Nutzer darf Tools sehen.
-</pre>
-
-<pre>
 <b>helpdesk</b>
-* "HELPDESK_VIEW", der Nutzer darf den Helpdesk sehen und bearbeiten.
+<b>superhero</b>
+<b>demo</b>
+<b>demoStudent</b>
+<b>demoTeacher</b>
 </pre>
+
+Die Rolle `user` ist eine Oberrolle aller anderen Rollen, außer Demo. Somit hat jeder Schul-Cloud Nutzer eine gewisse Anzahl an Basisberechtigungen.
+
+Die Rolle `demo` ist eine Oberrolle aller demo spezifischen Rollen.
+
 
 &nbsp;
 
