@@ -70,7 +70,7 @@ Die Rolle `demo` ist eine Oberrolle aller demo spezifischen Rollen.
 
 ### Registrierung
 
-#### Schule ohne SSO (Moodle, ITSlearning, LernSax)
+#### Schule ohne SSO (Moodle, ITSlearning)
 
 ![](https://github.com/schulcloud/schulcloud-server/wiki/images/login-regular.png)
 
@@ -78,7 +78,7 @@ Die Rolle `demo` ist eine Oberrolle aller demo spezifischen Rollen.
 1. **Lehrkraft** verteilt diesen via E-Mail oder an der Tafel
 1. **Schüler** registriert sich mit seinen Daten
 
-#### Schule mit SSO (Moodle, ITSlearning, LernSax)
+#### Schule mit SSO (Moodle, ITSlearning)
 
 ![](https://github.com/schulcloud/schulcloud-server/wiki/images/login-sso.png)
 
