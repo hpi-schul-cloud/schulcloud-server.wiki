@@ -6,6 +6,7 @@ Benötigt werden
 _Versionshinweis:_ Diese Anleitung wurde mit Moodle-Version 3.3 erstellt. Einzelne Schritte können bei neueren/älteren Versionen abweichen. Desweiteren ist der Moodle-unterstützte Login aktuell bis zur Version 3.8 funktionsfähig getestet. Wir aktualisieren hier, sobald wir neuere Versionen getestet haben.
 
 In neueren Versionen muss die neue "Mobile Webservices" Einstellung aktiviert werden, siehe Dokumentation:
+
 [https://docs.moodle.org/38/de/Mobile_Webservices](https://docs.moodle.org/38/de/Mobile_Webservices) (deutsch)
 [https://docs.moodle.org/38/en/Mobile_web_services](https://docs.moodle.org/38/en/Mobile_web_services) (englisch)
 
